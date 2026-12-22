@@ -1,9 +1,6 @@
 streamlit
-streamlit-ketcher
-numpy
+numpy==1.24.3
+scikit-learn==1.3.2
+joblib==1.4.2
 pandas
-scikit-learn
 rdkit
-joblib
-pillow
-openpyxl
