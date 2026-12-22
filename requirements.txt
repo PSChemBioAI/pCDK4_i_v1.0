@@ -1,6 +1,8 @@
 streamlit
-numpy
-scikit-learn
-joblib
+numpy==1.24.3
+scikit-learn==1.3.2
+joblib==1.4.2
 pandas
 rdkit
+streamlit-ketcher
+Pillow
